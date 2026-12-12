@@ -1,0 +1,21 @@
+{
+  "name": "longtail-solana-analytics",
+  "version": "1.0.0",
+  "description": "Long Tail: Solana long-tail token discovery & analytics powered by CoinGecko API",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "longtail": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "report": "tsx src/cli.ts report",
+    "watch": "tsx watch src/cli.ts report",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}

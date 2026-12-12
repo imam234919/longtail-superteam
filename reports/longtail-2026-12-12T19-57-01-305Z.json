@@ -1,0 +1,319 @@
+{
+  "generatedAt": "2026-12-12T19:57:01.305Z",
+  "source": "CoinGecko public API (category: solana-ecosystem)",
+  "scanned": 750,
+  "methodology": "score.ts — turnover anomaly (robust z via MAD), ATL recovery, ATH headroom, supply unlock, micro-cap bonus",
+  "top": [
+    {
+      "id": "fuelcell-energy-ondo-tokenized",
+      "symbol": "fcelon",
+      "name": "FuelCell Energy (Ondo Tokenized)",
+      "price": 7.99,
+      "marketCap": 1826.9,
+      "volume24h": 151621,
+      "turnoverRatio": 82.99359570857737,
+      "turnoverZ": 11533.088148591902,
+      "atlRecovery": 1.2254601226993866,
+      "athHeadroom": 0.792143600416233,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 11533.1 MADs above category median",
+        "79% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "gardenfarm",
+      "symbol": "gdn",
+      "name": "GardenFarm",
+      "price": 0.0000019,
+      "marketCap": 1444.89,
+      "volume24h": 560.05,
+      "turnoverRatio": 0.3876073611139948,
+      "turnoverZ": 53.05621955879705,
+      "atlRecovery": 1.0052910052910053,
+      "athHeadroom": 0.979857945510442,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 53.1 MADs above category median",
+        "98% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "kita-2",
+      "symbol": "$kita",
+      "name": "KITA",
+      "price": 0.00000149,
+      "marketCap": 1410.11,
+      "volume24h": 527.69,
+      "turnoverRatio": 0.3742190325577438,
+      "turnoverZ": 51.19559852663109,
+      "atlRecovery": 1.1825396825396826,
+      "athHeadroom": 0.9976598083869954,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 51.2 MADs above category median",
+        "100% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "baby-cali",
+      "symbol": "babycali",
+      "name": "Baby Cali",
+      "price": 0.00000157,
+      "marketCap": 1551.04,
+      "volume24h": 448.05,
+      "turnoverRatio": 0.2888706932122963,
+      "turnoverZ": 39.33445285938992,
+      "atlRecovery": 1.1544117647058825,
+      "athHeadroom": 0.9999209316169283,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 39.3 MADs above category median",
+        "100% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "crypto-girls",
+      "symbol": "cg",
+      "name": "Crypto Girls",
+      "price": 0.00000188,
+      "marketCap": 1874.24,
+      "volume24h": 249.41,
+      "turnoverRatio": 0.13307260542940072,
+      "turnoverZ": 17.682668793727,
+      "atlRecovery": 1.0273224043715847,
+      "athHeadroom": 0.9873706838640333,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 17.7 MADs above category median",
+        "99% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "the-black-maned-wolf",
+      "symbol": "lobo",
+      "name": "The Black Maned Wolf",
+      "price": 0.00000177,
+      "marketCap": 1724.55,
+      "volume24h": 123.29,
+      "turnoverRatio": 0.0714911136238439,
+      "turnoverZ": 9.1244818352752,
+      "atlRecovery": 1.0858895705521472,
+      "athHeadroom": 0.9873200085966043,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 9.1 MADs above category median",
+        "99% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "christmas-season",
+      "symbol": "xmas",
+      "name": "Christmas Season",
+      "price": 0.00000178,
+      "marketCap": 1777.44,
+      "volume24h": 97.52,
+      "turnoverRatio": 0.05486542443064182,
+      "turnoverZ": 6.813953911109255,
+      "atlRecovery": 1.119496855345912,
+      "athHeadroom": 0.9928913738019169,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 6.8 MADs above category median",
+        "99% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "shrimps",
+      "symbol": "shrimps",
+      "name": "SHRIMPS",
+      "price": 0.00000198,
+      "marketCap": 1980.05,
+      "volume24h": 104.18,
+      "turnoverRatio": 0.05261483295876367,
+      "turnoverZ": 6.501181647581655,
+      "atlRecovery": 1.1647058823529413,
+      "athHeadroom": 0.9812268891627951,
+      "supplyUnlocked": 1,
+      "longTailScore": 9.5,
+      "reasons": [
+        "turnover 6.5 MADs above category median",
+        "98% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "hairy-creature",
+      "symbol": "creature",
+      "name": "hairy creature",
+      "price": 0.00000158,
+      "marketCap": 1575.48,
+      "volume24h": 67.83,
+      "turnoverRatio": 0.04305354558610709,
+      "turnoverZ": 5.172417395539035,
+      "atlRecovery": 1.039473684210526,
+      "athHeadroom": 0.992700055442617,
+      "supplyUnlocked": 1,
+      "longTailScore": 8.67,
+      "reasons": [
+        "turnover 5.2 MADs above category median",
+        "99% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "tappycoin",
+      "symbol": "tappy",
+      "name": "tappycoin",
+      "price": 0.00000273,
+      "marketCap": 1857.97,
+      "volume24h": 164.94,
+      "turnoverRatio": 0.08877430744306958,
+      "turnoverZ": 11.526385387906332,
+      "atlRecovery": 1.0036764705882355,
+      "athHeadroom": 0.9939800216101788,
+      "supplyUnlocked": 0.6966957957681665,
+      "longTailScore": 8.5,
+      "reasons": [
+        "turnover 11.5 MADs above category median",
+        "99% below ATH (headroom)",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "methode-electronics-ondo-tokenized",
+      "symbol": "meion",
+      "name": "Methode Electronics (Ondo Tokenized)",
+      "price": 5.52,
+      "marketCap": 121.7,
+      "volume24h": 5.09,
+      "turnoverRatio": 0.04182415776499589,
+      "turnoverZ": 5.001565236732385,
+      "atlRecovery": 1.314285714285714,
+      "athHeadroom": 0.7299412915851272,
+      "supplyUnlocked": 1,
+      "longTailScore": 8.5,
+      "reasons": [
+        "turnover 5.0 MADs above category median",
+        "73% below ATH (headroom)",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "wendy-s-ondo-tokenized-stock",
+      "symbol": "wenon",
+      "name": "Wendy's (Ondo Tokenized Stock)",
+      "price": 9.62,
+      "marketCap": 308.82,
+      "volume24h": 95.94,
+      "turnoverRatio": 0.31066640761608705,
+      "turnoverZ": 42.36347656913757,
+      "atlRecovery": 1.5693311582381728,
+      "athHeadroom": 0.03316582914572865,
+      "supplyUnlocked": 1,
+      "longTailScore": 8.39,
+      "reasons": [
+        "turnover 42.4 MADs above category median",
+        "recovered 1.6x off ATL",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "twist-bioscience-ondo-tokenized",
+      "symbol": "twston",
+      "name": "Twist Bioscience (Ondo Tokenized)",
+      "price": 98.64,
+      "marketCap": 152.58,
+      "volume24h": 159553,
+      "turnoverRatio": 1045.700616070258,
+      "turnoverZ": 145323.71947145765,
+      "atlRecovery": 1.0367878915282742,
+      "athHeadroom": 0.1998053054271112,
+      "supplyUnlocked": 1,
+      "longTailScore": 8,
+      "reasons": [
+        "turnover 145323.7 MADs above category median",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "maxlinear-ondo-tokenized",
+      "symbol": "mxlon",
+      "name": "MaxLinear (Ondo Tokenized)",
+      "price": 43.53,
+      "marketCap": 1789.53,
+      "volume24h": 144147,
+      "turnoverRatio": 80.55020033193072,
+      "turnoverZ": 11193.52127819543,
+      "atlRecovery": 1.1726831896551726,
+      "athHeadroom": 0.6733453399369653,
+      "supplyUnlocked": 1,
+      "longTailScore": 8,
+      "reasons": [
+        "turnover 11193.5 MADs above category median",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    },
+    {
+      "id": "williams-ondo-tokenized",
+      "symbol": "wmbon",
+      "name": "Williams (Ondo Tokenized)",
+      "price": 69.62,
+      "marketCap": 527.33,
+      "volume24h": 263.8,
+      "turnoverRatio": 0.500256006675137,
+      "turnoverZ": 68.71138056679385,
+      "atlRecovery": 1.0797146401985112,
+      "athHeadroom": 0.12647427854454202,
+      "supplyUnlocked": 1,
+      "longTailScore": 8,
+      "reasons": [
+        "turnover 68.7 MADs above category median",
+        "100% supply unlocked",
+        "micro-cap (<$5M)",
+        ""
+      ]
+    }
+  ]
+}
